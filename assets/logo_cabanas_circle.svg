@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <path id="arcTop" d="M 40,150 A 110,110 0 0,1 260,150" fill="none"/>
+    <path id="arcBottom" d="M 260,150 A 110,110 0 0,1 40,150" fill="none"/>
+    <radialGradient id="bgGrad" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="75%" stop-color="#FBF6EE"/>
+      <stop offset="100%" stop-color="#EFE4D2"/>
+    </radialGradient>
+    <filter id="subtleShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Shadow & Base Cream Circle -->
+  <circle cx="150" cy="150" r="144" fill="url(#bgGrad)" stroke="#B87D3E" stroke-width="4" filter="url(#subtleShadow)"/>
+
+  <!-- Outer Beaded / Dashed Ring -->
+  <circle cx="150" cy="150" r="136" fill="none" stroke="#223528" stroke-width="1.5" stroke-dasharray="3.5 3" opacity="0.78"/>
+
+  <!-- Inner Framing Rings -->
+  <circle cx="150" cy="150" r="96" fill="none" stroke="#B87D3E" stroke-width="2" opacity="0.9"/>
+  <circle cx="150" cy="150" r="92" fill="none" stroke="#223528" stroke-width="0.75" opacity="0.4"/>
+
+  <!-- Top Curved Text -->
+  <text font-family="'Space Mono', 'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#1F2E23" letter-spacing="3.6">
+    <textPath href="#arcTop" startOffset="50%" text-anchor="middle">
+      CABAÑAS DE BOSQUE &amp; RÍO
+    </textPath>
+  </text>
+
+  <!-- Bottom Curved Text -->
+  <text font-family="'Space Mono', 'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700" fill="#8C5926" letter-spacing="3">
+    <textPath href="#arcBottom" startOffset="50%" text-anchor="middle">
+      • TINAJAS &amp; NATURALEZA •
+    </textPath>
+  </text>
+
+  <!-- Decorative Stars on Equator -->
+  <text x="32" y="153" font-size="11" fill="#B87D3E" text-anchor="middle">✦</text>
+  <text x="268" y="153" font-size="11" fill="#B87D3E" text-anchor="middle">✦</text>
+
+  <!-- Center Illustration: A-Frame Cabin + Southern Pines + River Wave -->
+  <g transform="translate(150, 108)" text-anchor="middle">
+    <!-- Left Pine Tree -->
+    <polygon points="-30,8 -22,-8 -14,8" fill="#2B4634"/>
+    <polygon points="-28,0 -22,-15 -16,0" fill="#223528"/>
+    <line x1="-22" y1="8" x2="-22" y2="12" stroke="#5A3B28" stroke-width="2"/>
+
+    <!-- Right Pine Tree -->
+    <polygon points="14,8 22,-8 30,8" fill="#2B4634"/>
+    <polygon points="16,0 22,-15 28,0" fill="#223528"/>
+    <line x1="22" y1="8" x2="22" y2="12" stroke="#5A3B28" stroke-width="2"/>
+
+    <!-- Chimney Smoke / Tinaja Steam -->
+    <path d="M9,-21 C7,-27 13,-30 10,-36" fill="none" stroke="#B87D3E" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- Nordic A-Frame Cabin -->
+    <polygon points="0,-24 -18,12 18,12" fill="#C48342" stroke="#23160E" stroke-width="1.8" stroke-linejoin="round"/>
+    <!-- Inner Glass Window Glow -->
+    <polygon points="0,-15 -11,10 11,10" fill="#FFF2D6" stroke="#23160E" stroke-width="1.2"/>
+    <!-- Window Mullions -->
+    <line x1="0" y1="-15" x2="0" y2="10" stroke="#23160E" stroke-width="1.2"/>
+    <line x1="-6.5" y1="0" x2="6.5" y2="0" stroke="#23160E" stroke-width="1.2"/>
+
+    <!-- River / Base Line -->
+    <path d="M-28,15 Q-14,12 0,15 T28,15" fill="none" stroke="#B87D3E" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Main Brand Title: CABAÑAS -->
+  <text x="150" y="159" font-family="'Cormorant Garamond', 'Playfair Display', Georgia, serif" font-size="27" font-weight="800" fill="#1F2E23" text-anchor="middle" letter-spacing="3">
+    CABAÑAS
+  </text>
+
+  <!-- Divider Line -->
+  <line x1="112" y1="168" x2="188" y2="168" stroke="#B87D3E" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="150" cy="168" r="2" fill="#223528"/>
+
+  <!-- Tagline -->
+  <text x="150" y="183" font-family="'Space Mono', 'Plus Jakarta Sans', monospace" font-size="8.5" font-weight="700" fill="#7A583B" text-anchor="middle" letter-spacing="2.4">
+    REFUGIO &amp; TINAJAS
+  </text>
+  <text x="150" y="198" font-family="'Caveat', cursive" font-size="14" font-weight="700" fill="#B87D3E" text-anchor="middle">
+    Sur de Chile
+  </text>
+</svg>
